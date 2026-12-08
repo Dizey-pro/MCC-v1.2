@@ -1,0 +1,6 @@
+{
+  "name": "Missie Group of Christian Colleges — Chegutu",
+  "description": "Official website for Missie Group of Christian Colleges, Chegutu Branch (Forms 1–6). Discover our Christian ethos, academic programmes, admissions, school life, and campus notices at Number 1 Warwick Road, Chegutu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
