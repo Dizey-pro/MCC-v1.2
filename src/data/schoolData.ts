@@ -1,3 +1,10 @@
+import campusWalkImg from '../assets/images/missie_campus_walk_4k_1796759155312.jpg';
+import chegutuExteriorImg from '../assets/images/missie_chegutu_exterior_4k_1796759156001.jpg';
+import scienceLabImg from '../assets/images/missie_science_lab_4k_1796759152010.jpg';
+import chapelAssemblyImg from '../assets/images/missie_chapel_assembly_4k_1796759152875.jpg';
+import libraryStudyImg from '../assets/images/missie_library_study_4k_1796759151863.jpg';
+import principalPortraitImg from '../assets/images/missie_principal_portrait_4k_1796759155586.jpg';
+
 export type PageId =
   | 'home'
   | 'about'
@@ -9,18 +16,18 @@ export type PageId =
   | 'faqs';
 
 export const SCHOOL_IMAGES = {
-  officialLogo: '/assets/aistudio/missie-full-logo-redesigned_20ef6421.png',
-  studentsReception: '/assets/aistudio/missie-students-reception_bb47735a.png',
-  campusWalk: '/src/assets/images/missie_campus_walk_4k_1796759155312.jpg',
-  chegutuExterior: '/src/assets/images/missie_chegutu_exterior_4k_1796759156001.jpg',
-  scienceLab: '/src/assets/images/missie_science_lab_4k_1796759152010.jpg',
-  chapelAssembly: '/src/assets/images/missie_chapel_assembly_4k_1796759152875.jpg',
-  libraryStudy: '/src/assets/images/missie_library_study_4k_1796759151863.jpg',
-  principalPortrait: '/src/assets/images/missie_principal_portrait_4k_1796759155586.jpg',
+  officialLogo: './assets/aistudio/missie-full-logo-redesigned_20ef6421.png',
+  studentsReception: './assets/aistudio/missie-students-reception_bb47735a.png',
+  campusWalk: campusWalkImg,
+  chegutuExterior: chegutuExteriorImg,
+  scienceLab: scienceLabImg,
+  chapelAssembly: chapelAssemblyImg,
+  libraryStudy: libraryStudyImg,
+  principalPortrait: principalPortraitImg,
 } as const;
 
 export const OFFICIAL_VIDEO_URL =
-  '/assets/aistudio/Missie_Group_of_Christian_Colleges_Best_of_the_Rest_._Chegutu_Branch_is_open_Enrollment_is_in_progress__Zimbabwe__christianeducation_...__EducationMatters__F_e822a635.mp4';
+  './assets/aistudio/Missie_Group_of_Christian_Colleges_Best_of_the_Rest_._Chegutu_Branch_is_open_Enrollment_is_in_progress__Zimbabwe__christianeducation_...__EducationMatters__F_e822a635.mp4';
 
 export const SCHOOL_INFO = {
   name: 'Missie Group of Christian Colleges',
